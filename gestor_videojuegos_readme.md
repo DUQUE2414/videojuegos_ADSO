@@ -15,7 +15,7 @@ Este documento reúne el entorno verificado en Linux (CachyOS) con Fish Shell, l
 * **Base de datos:** MariaDB / MySQL (`10.4.32-MariaDB` vía XAMPP) — base de datos `gestor_videojuegos`
 * **Entorno de desarrollo:** Visual Studio Code y XAMPP
 * **Sistema operativo:** Linux (CachyOS)
-* **Shell:** Fish Shell
+* **Shell:**  Fish Shell
 * **Control de versiones:**  Git
 
 ### Propósito y alcance
