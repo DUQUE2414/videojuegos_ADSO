@@ -16,7 +16,7 @@ Este documento reúne el entorno verificado en Linux (CachyOS) con Fish Shell, l
 * **Entorno de desarrollo:** Visual Studio Code y XAMPP
 * **Sistema operativo:** Linux (CachyOS)
 * **Shell:** Fish Shell
-* **Control de versiones:** Git
+* **Control de versiones:**  Git
 
 ### Propósito y alcance
 
