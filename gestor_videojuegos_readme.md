@@ -20,7 +20,7 @@ Este documento reúne el entorno verificado en Linux (CachyOS) con Fish Shell, l
 
 ### Propósito y alcance
 
-**Gestor Videojuegos** permite administrar un inventario de videojuegos (`nombre`, `plataforma`, `stock`, `lanzamiento`, `precio`) y gestionar las cuentas de usuario (`name`, `email`, `password`, `role`) con distintos niveles de acceso (`admin`, `vendedor`, `cliente`), incorporando interfaces adaptadas al dominio de videojuegos
+**Gestor Videojuegos** permite administrar un inventario de videojuegos (`nombre`, `plataforma`, `stock`, `lanzamiento`, `precio`) y gestionar las cuentas de usuario (`name`, `email`, `password`, `role` ) con distintos niveles de acceso (`admin`, `vendedor`, `cliente`), incorporando interfaces adaptadas al dominio de videojuegos
 
 ## 2. Herramientas y versiones verificadas
 
