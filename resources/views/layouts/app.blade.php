@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Gestor ADSO')</title>
+    <title>@yield('title', 'Videojuegos ADSO')</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen bg-gray-50 font-sans text-gray-800 antialiased">
@@ -11,21 +11,21 @@
         <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
             <div class="flex items-center gap-6">
                 <a
-                    href="{{ route('aprendices.index') }}"
+                    href="{{ route('videojuegos.index') }}"
                     class="flex items-center gap-2 text-base font-bold tracking-tight text-gray-900"
                 >
                     <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-xs font-bold text-white shadow-sm">
-                        GA
+                        VA
                     </span>
-                    <span>Gestor ADSO</span>
+                    <span>Videojuegos ADSO</span>
                 </a>
 
                 @auth
                     <a
-                        href="{{ route('aprendices.index') }}"
-                        class="{{ request()->routeIs('aprendices.*') ? 'bg-indigo-50 text-indigo-700' : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900' }} rounded-lg px-3 py-1.5 text-sm font-medium transition"
+                        href="{{ route('videojuegos.index') }}"
+                        class="{{ request()->routeIs('videojuegos.*') ? 'bg-indigo-50 text-indigo-700' : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900' }} rounded-lg px-3 py-1.5 text-sm font-medium transition"
                     >
-                        Aprendices
+                        Videojuegos 
                     </a>
 
                     @can('manage-users')
@@ -42,7 +42,7 @@
             <div class="flex flex-wrap items-center gap-3">
                 @auth
                     <span class="text-sm text-gray-600">
-                        Hola, <strong class="font-semibold text-gray-900">{{ auth()->user()->name }}</strong>
+                        Bienvenido, <strong class="font-semibold text-gray-900">{{ auth()->user()->name }}</strong>
                     </span>
 
                     @if (Route::has('profile.edit'))

@@ -1,14 +1,14 @@
 <?php
 
 use App\Http\Controllers\Admin\UserController;
-use App\Http\Controllers\AprendizController;
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\VideojuegoController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', fn () => redirect()->route('aprendices.index'));
+Route::get('/', fn () => redirect()->route('videojuegos.index'));
 
 Route::middleware('auth')->group(function () {
-    Route::resource('aprendices', AprendizController::class);
+    Route::resource('videojuegos', VideojuegoController::class);
 
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');

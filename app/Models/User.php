@@ -22,28 +22,26 @@ class User extends Authenticatable
         'remember_token',
     ];
 
-    protected $casts = [
-        'email_verified_at' => 'datetime',
-        'password' => 'hashed',
-    ];
-
-    public function isRole(string $role): bool
+    protected function casts(): array
     {
-        return $this->role === $role;
+        return [
+            'email_verified_at' => 'datetime',
+            'password' => 'hashed',
+        ];
     }
 
     public function isAdmin(): bool
     {
-        return $this->isRole('admin');
+        return $this->role === 'admin';
     }
 
-    public function isInstructor(): bool
+    public function isVendedor(): bool
     {
-        return $this->isRole('instructor');
+        return in_array($this->role, ['vendedor', 'moderador'], true);
     }
 
-    public function isAprendiz(): bool
+    public function isCliente(): bool
     {
-        return $this->isRole('aprendiz');
+        return in_array($this->role, ['cliente', 'usuario'], true);
     }
 }

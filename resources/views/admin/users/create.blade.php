@@ -3,6 +3,8 @@
 @section('title', 'Crear Usuario')
 
 @section('content')
+@php($roles = $roles ?? ['admin', 'vendedor', 'cliente'])
+
 <div class="mx-auto max-w-2xl px-4 py-6 sm:px-6 lg:px-8">
     <h1 class="mb-6 text-2xl font-bold text-gray-900">Crear Usuario</h1>
 
@@ -29,7 +31,7 @@
             <label class="mb-1 block text-sm font-medium text-gray-700">Rol</label>
             <select name="role" required class="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm">
                 @foreach($roles as $r)
-                    <option value="{{ $r }}" {{ old('role') === $r ? 'selected' : '' }}>{{ ucfirst($r) }}</option>
+                    <option value="{{ $r }}" {{ old('role', 'cliente') === $r ? 'selected' : '' }}>{{ ucfirst($r) }}</option>
                 @endforeach
             </select>
             @error('role')

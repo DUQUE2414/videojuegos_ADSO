@@ -1,7 +1,7 @@
 <x-guest-layout>
     <div class="mb-6 text-center">
         <span class="inline-flex items-center rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700">
-            Gestor ADSO
+            Videojuegos ADSO
         </span>
         <h1 class="mt-3 text-xl font-bold tracking-tight text-gray-900">
             Iniciar sesión

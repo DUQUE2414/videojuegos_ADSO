@@ -18,52 +18,68 @@
             id="nombre"
             type="text"
             name="nombre"
-            value="{{ old('nombre', $aprendiz->nombre) }}"
-            maxlength="120"
+            value="{{ old('nombre', $videojuego->nombre ?? '') }}"
+            maxlength="255"
             required
             class="mt-1.5 block w-full rounded-lg border-gray-300 text-sm shadow-sm focus:border-indigo-500 focus:ring-indigo-500"
         >
     </div>
 
     <div>
-        <label for="documento" class="block text-sm font-medium text-gray-700">
-            Documento
+        <label for="plataforma" class="block text-sm font-medium text-gray-700">
+            Plataforma
         </label>
         <input
-            id="documento"
+            id="plataforma"
             type="text"
-            name="documento"
-            value="{{ old('documento', $aprendiz->documento) }}"
-            maxlength="40"
+            name="plataforma"
+            value="{{ old('plataforma', $videojuego->plataforma ?? '') }}"
+            maxlength="100"
             required
             class="mt-1.5 block w-full rounded-lg border-gray-300 text-sm shadow-sm focus:border-indigo-500 focus:ring-indigo-500"
         >
     </div>
 
     <div>
-        <label for="correo" class="block text-sm font-medium text-gray-700">
-            Correo
+        <label for="stock" class="block text-sm font-medium text-gray-700">
+            Stock
         </label>
         <input
-            id="correo"
-            type="email"
-            name="correo"
-            value="{{ old('correo', $aprendiz->correo) }}"
-            maxlength="120"
-            required
-            class="mt-1.5 block w-full rounded-lg border-gray-300 text-sm shadow-sm focus:border-indigo-500 focus:ring-indigo-500"
-        >
-    </div>
-
-    <div>
-        <label for="ficha_id" class="block text-sm font-medium text-gray-700">
-            Ficha
-        </label>
-        <input
-            id="ficha_id"
+            id="stock"
             type="number"
-            name="ficha_id"
-            value="{{ old('ficha_id', $aprendiz->ficha_id) }}"
+            name="stock"
+            value="{{ old('stock', $videojuego->stock ?? 0) }}"
+            min="0"
+            required
+            class="mt-1.5 block w-full rounded-lg border-gray-300 text-sm shadow-sm focus:border-indigo-500 focus:ring-indigo-500"
+        >
+    </div>
+
+    <div>
+        <label for="lanzamiento" class="block text-sm font-medium text-gray-700">
+            Lanzamiento
+        </label>
+        <input
+            id="lanzamiento"
+            type="date"
+            name="lanzamiento"
+            value="{{ old('lanzamiento', isset($videojuego->lanzamiento) ? \Illuminate\Support\Carbon::parse($videojuego->lanzamiento)->format('Y-m-d') : '') }}"
+            class="mt-1.5 block w-full rounded-lg border-gray-300 text-sm shadow-sm focus:border-indigo-500 focus:ring-indigo-500"
+        >
+    </div>
+
+    <div class="sm:col-span-2">
+        <label for="precio" class="block text-sm font-medium text-gray-700">
+            Precio
+        </label>
+        <input
+            id="precio"
+            type="number"
+            name="precio"
+            value="{{ old('precio', $videojuego->precio ?? 0) }}"
+            min="0"
+            step="0.01"
+            required
             class="mt-1.5 block w-full rounded-lg border-gray-300 text-sm shadow-sm focus:border-indigo-500 focus:ring-indigo-500"
         >
     </div>
@@ -71,7 +87,7 @@
 
 <div class="mt-6 flex items-center justify-end gap-3 border-t border-gray-100 pt-5">
     <a
-        href="{{ route('aprendices.index') }}"
+        href="{{ route('videojuegos.index') }}"
         class="rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50"
     >
         Cancelar
